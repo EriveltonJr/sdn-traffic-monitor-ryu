@@ -1,0 +1,10 @@
+h2 iperf -s -i 2 -y C > /root/resultados/atual_iperf_srv_tcp.csv &
+h2 iperf -s -u -i 2 -y C > /root/resultados/atual_iperf_srv_udp.csv &
+h1 ping -D -i 1 -c 55 10.0.0.2 > /root/resultados/atual_ping.txt &
+sh sleep 5
+h1 iperf -c 10.0.0.2 -t 40 -i 2 -y C > /root/resultados/atual_iperf_tcp.csv &
+sh sleep 12
+h3 iperf -c 10.0.0.2 -u -b 50M -t 10 -i 2 -y C > /root/resultados/atual_iperf_udp.csv &
+sh sleep 35
+h2 pkill iperf
+sh ls -l /root/resultados

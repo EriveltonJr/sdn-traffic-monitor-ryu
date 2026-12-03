@@ -1,0 +1,58 @@
+grupo,fase,serie,media,desvio_padrao,repeticoes
+anomalia,TCP (antes),fluxo_tcp_ryu,20.016,0.005,3
+anomalia,TCP (antes),iperf_tcp,19.093,0.092,3
+anomalia,TCP (antes),porta1_rx,20.006,0.007,3
+anomalia,TCP (antes),porta2_tx,19.998,0.002,3
+anomalia,TCP (antes),porta3_rx,0.0,0.0,3
+anomalia,TCP (antes),rtt_ping_ms,16.859,0.571,3
+anomalia,TCP (depois),fluxo_tcp_ryu,20.161,0.138,3
+anomalia,TCP (depois),fluxo_udp_ryu,0.0,0.0,3
+anomalia,TCP (depois),iperf_tcp,19.093,0.038,3
+anomalia,TCP (depois),porta1_rx,19.998,0.007,3
+anomalia,TCP (depois),porta2_tx,19.998,0.002,3
+anomalia,TCP (depois),porta3_rx,0.0,0.0,3
+anomalia,TCP (depois),rtt_ping_ms,16.37,0.289,3
+anomalia,TCP e UDP,fluxo_tcp_ryu,6.422,0.023,3
+anomalia,TCP e UDP,fluxo_udp_ryu,13.611,0.056,3
+anomalia,TCP e UDP,iperf_tcp,6.134,0.139,3
+anomalia,TCP e UDP,iperf_udp_recebido,13.209,0.016,3
+anomalia,TCP e UDP,porta1_rx,6.418,0.024,3
+anomalia,TCP e UDP,porta2_tx,19.998,0.001,3
+anomalia,TCP e UDP,porta3_rx,13.586,0.034,3
+anomalia,TCP e UDP,rtt_ping_ms,42.497,0.453,3
+anomalia,sem iperf,rtt_ping_ms,0.161,0.008,3
+baseline,TCP,fluxo_tcp_ryu,20.005,0.003,3
+baseline,TCP,iperf_tcp,19.137,0.0,3
+baseline,TCP,porta1_rx,19.994,0.015,3
+baseline,TCP,porta2_tx,19.995,0.008,3
+baseline,TCP,porta3_rx,0.0,0.0,3
+baseline,TCP,rtt_ping_ms,15.746,4.056,3
+baseline,TCP e UDP,fluxo_tcp_ryu,9.185,0.056,3
+baseline,TCP e UDP,fluxo_udp_ryu,10.753,0.063,3
+baseline,TCP e UDP,iperf_tcp,8.796,0.058,3
+baseline,TCP e UDP,iperf_udp_recebido,10.487,0.002,3
+baseline,TCP e UDP,porta1_rx,9.211,0.003,3
+baseline,TCP e UDP,porta2_tx,19.999,0.001,3
+baseline,TCP e UDP,porta3_rx,10.785,0.0,3
+baseline,TCP e UDP,rtt_ping_ms,26.968,7.667,3
+baseline,UDP,fluxo_tcp_ryu,0.0,0.0,3
+baseline,UDP,fluxo_udp_ryu,10.876,0.083,3
+baseline,UDP,iperf_udp_recebido,10.486,0.0,3
+baseline,UDP,porta1_rx,0.001,0.0,3
+baseline,UDP,porta2_tx,10.786,0.001,3
+baseline,UDP,porta3_rx,10.786,0.001,3
+baseline,UDP,rtt_ping_ms,0.043,0.002,3
+baseline,sem iperf,rtt_ping_ms,0.236,0.036,3
+baseline_int10,TCP,iperf_tcp,19.137,0.0,1
+baseline_int10,TCP,rtt_ping_ms,10.018,0.0,1
+baseline_int10,TCP e UDP,fluxo_tcp_ryu,9.211,0.0,1
+baseline_int10,TCP e UDP,fluxo_udp_ryu,10.797,0.0,1
+baseline_int10,TCP e UDP,iperf_tcp,8.796,0.0,1
+baseline_int10,TCP e UDP,iperf_udp_recebido,10.486,0.0,1
+baseline_int10,TCP e UDP,porta1_rx,9.189,0.0,1
+baseline_int10,TCP e UDP,porta2_tx,19.975,0.0,1
+baseline_int10,TCP e UDP,porta3_rx,10.787,0.0,1
+baseline_int10,TCP e UDP,rtt_ping_ms,17.542,0.0,1
+baseline_int10,UDP,iperf_udp_recebido,10.486,0.0,1
+baseline_int10,UDP,rtt_ping_ms,0.099,0.0,1
+baseline_int10,sem iperf,rtt_ping_ms,0.163,0.0,1

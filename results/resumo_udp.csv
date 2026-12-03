@@ -1,0 +1,8 @@
+tag,jitter_ms,datagramas_perdidos,datagramas_total,perda_pct
+anomalia_1,4.154,0,11288,0.0
+anomalia_2,4.115,0,11285,0.0
+anomalia_3,4.121,0,11294,0.0
+baseline_1,0.003,0,26749,0.0
+baseline_2,0.002,0,26749,0.0
+baseline_3,0.001,0,26748,0.0
+baseline_int10,0.012,0,26749,0.0
