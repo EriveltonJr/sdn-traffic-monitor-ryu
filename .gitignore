@@ -7,18 +7,6 @@ __pycache__/
 .venv/
 venv/
 
-article/*.aux
-article/*.bbl
-article/*.blg
-article/*.log
-article/*.out
-article/*.toc
-article/*.fls
-article/*.fdb_latexmk
-article/*.synctex.gz
-article/*.nav
-article/*.snm
-
 *.swp
 *~
 .DS_Store

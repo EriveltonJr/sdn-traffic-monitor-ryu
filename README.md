@@ -1,8 +1,11 @@
 # Telemetria programável com Ryu: Traffic Monitor em OpenFlow 1.3
 
-Projeto final da disciplina CPPGCC/CCN005, Tópicos Especiais em Redes de Computadores (Redes Definidas por Software), do Programa de Pós-Graduação em Ciência da Computação da Universidade Federal do Piauí (PPGCC/UFPI), ministrada pelo Prof. Dr. Rayner Gomes Sousa.
+Projeto final da disciplina Tópicos Avançados em Redes de Computadores, do Programa de Pós-Graduação em Ciência da Computação da Universidade Federal do Piauí (PPGCC/UFPI), ministrada pelo Prof. Dr. Rayner Gomes Sousa.
 
 Autor: Francisco Erivelton.
+
+- Artigo: [artigo/Telemetria_SDN_Ryu_Francisco_Erivelton.pdf](artigo/Telemetria_SDN_Ryu_Francisco_Erivelton.pdf)
+- Vídeo de apresentação: [https://youtu.be/ChT_Rw0w0mw](https://youtu.be/ChT_Rw0w0mw)
 
 ## Descrição
 
@@ -41,7 +44,7 @@ sdn-traffic-monitor-ryu/
   figs/                       gráficos gerados
   docs/artigo-base/           ficha do artigo analisado na Trilha B
   docs/arquitetura/           diagramas da arquitetura proposta
-  article/                    artigo no modelo SBC (LaTeX)
+  artigo/                     artigo final em PDF
 ```
 
 ## Pré-requisitos
@@ -239,6 +242,14 @@ O `resumo.py` grava em `results/`:
 | `resumo_controle.csv` | bytes e mensagens OpenFlow por categoria no canal de controle, ciclos de polling, bytes de estatísticas por ciclo e por segundo |
 
 As fases são delimitadas pelas janelas dos clientes iperf, reconstruídas a partir do carimbo de tempo das linhas `-y C`. Esse carimbo tem resolução de 1 s e usa o fuso do container (UTC); se o container usar outro fuso, informe a diferença em horas na variável `FUSO_IPERF_HORAS`.
+
+## Artigo
+
+O artigo do trabalho, no modelo da SBC, está em [artigo/Telemetria_SDN_Ryu_Francisco_Erivelton.pdf](artigo/Telemetria_SDN_Ryu_Francisco_Erivelton.pdf). Ele descreve a metodologia, os resultados da telemetria, a análise da Trilha B, a arquitetura proposta e a comparação com o monitoramento tradicional.
+
+## Vídeo
+
+A apresentação para a turma, com a demonstração no terminal, está em [https://youtu.be/ChT_Rw0w0mw](https://youtu.be/ChT_Rw0w0mw).
 
 ## Artigo analisado (Trilha B)
 
