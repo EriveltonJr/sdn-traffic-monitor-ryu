@@ -249,7 +249,7 @@ O artigo do trabalho, no modelo da SBC, está em [artigo/Telemetria_SDN_Ryu_Fran
 
 ## Vídeo
 
-A apresentação para a turma, com a demonstração no terminal, está em [https://youtu.be/ChT_Rw0w0mw](https://youtu.be/ChT_Rw0w0mw).
+A apresentação, com a demonstração no terminal, está em [https://youtu.be/ChT_Rw0w0mw](https://youtu.be/ChT_Rw0w0mw).
 
 ## Artigo analisado (Trilha B)
 
